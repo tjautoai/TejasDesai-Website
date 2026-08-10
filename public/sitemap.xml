@@ -5,6 +5,7 @@
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
+  <!-- Revenue Pages -->
   <url>
     <loc>https://www.tejasdesai.realtor/buy</loc>
     <changefreq>monthly</changefreq>
@@ -12,6 +13,16 @@
   </url>
   <url>
     <loc>https://www.tejasdesai.realtor/sell</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.tejasdesai.realtor/home-valuation</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.tejasdesai.realtor/relocation</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
