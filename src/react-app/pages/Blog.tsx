@@ -21,6 +21,14 @@ export default function BlogPage() {
       <Helmet>
         <title>Pittsburgh Real Estate News & Market Reports | Tejas Desai</title>
         <meta name="description" content="Stay updated with the latest Pittsburgh real estate market reports, neighborhood insights, and home buying/selling tips from Tejas Desai, REALTOR®." />
+        <link rel="canonical" href="https://www.tejasdesai.realtor/blog" />
+        <meta property="og:url" content="https://www.tejasdesai.realtor/blog" />
+        <meta property="og:title" content="Pittsburgh Real Estate News & Market Reports | Tejas Desai" />
+        <meta property="og:description" content="Stay updated with the latest Pittsburgh real estate market reports, neighborhood insights, and home buying/selling tips from Tejas Desai, REALTOR®." />
+        <meta property="og:image" content="https://www.tejasdesai.realtor/tejas-headshot.jpg" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="Pittsburgh Real Estate News & Market Reports | Tejas Desai" />
+        <meta name="twitter:description" content="Stay updated with the latest Pittsburgh real estate market reports, neighborhood insights, and home buying/selling tips from Tejas Desai, REALTOR®." />
       </Helmet>
       <Header />
       <main>

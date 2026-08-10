@@ -24,6 +24,14 @@ export default function ListingsPage() {
       <Helmet>
         <title>Pittsburgh Real Estate Listings | Wexford & Cranberry Homes | Tejas Desai</title>
         <meta name="description" content="Search active listings and view past transactions across Wexford, Cranberry, and Sewickley. Get access to off-market Pittsburgh properties with Tejas Desai." />
+        <link rel="canonical" href="https://www.tejasdesai.realtor/listings" />
+        <meta property="og:url" content="https://www.tejasdesai.realtor/listings" />
+        <meta property="og:title" content="Pittsburgh Real Estate Listings | Wexford & Cranberry Homes | Tejas Desai" />
+        <meta property="og:description" content="Search active listings and view past transactions across Wexford, Cranberry, and Sewickley. Get access to off-market Pittsburgh properties with Tejas Desai." />
+        <meta property="og:image" content="https://www.tejasdesai.realtor/tejas-headshot.jpg" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="Pittsburgh Real Estate Listings | Wexford & Cranberry Homes | Tejas Desai" />
+        <meta name="twitter:description" content="Search active listings and view past transactions across Wexford, Cranberry, and Sewickley. Get access to off-market Pittsburgh properties with Tejas Desai." />
       </Helmet>
       <Header />
       <main>

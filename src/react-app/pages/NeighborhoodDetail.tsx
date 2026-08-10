@@ -32,6 +32,14 @@ export default function NeighborhoodDetailPage() {
       <Helmet>
         <title>{neighborhood.name} | Pittsburgh Neighborhood Guide | Tejas Desai</title>
         <meta name="description" content={`Learn about ${neighborhood.name} in Pittsburgh. Schools, commute, and real estate market insights with Tejas Desai, REALTOR®.`} />
+        <link rel="canonical" href={`https://www.tejasdesai.realtor/neighborhoods/${id}`} />
+        <meta property="og:url" content={`https://www.tejasdesai.realtor/neighborhoods/${id}`} />
+        <meta property="og:title" content={`${neighborhood.name} | Pittsburgh Neighborhood Guide | Tejas Desai`} />
+        <meta property="og:description" content={`Learn about ${neighborhood.name} in Pittsburgh. Schools, commute, and real estate market insights with Tejas Desai, REALTOR®.`} />
+        <meta property="og:image" content="https://www.tejasdesai.realtor/tejas-headshot.jpg" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content={`${neighborhood.name} | Pittsburgh Neighborhood Guide | Tejas Desai`} />
+        <meta name="twitter:description" content={`Learn about ${neighborhood.name} in Pittsburgh. Schools, commute, and real estate market insights with Tejas Desai, REALTOR®.`} />
       </Helmet>
       <Header />
       <main>

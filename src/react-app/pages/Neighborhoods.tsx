@@ -25,6 +25,14 @@ export default function NeighborhoodsPage() {
       <Helmet>
         <title>Pittsburgh Neighborhood Guides | Wexford, Cranberry, Sewickley | Tejas Desai</title>
         <meta name="description" content="Discover the best places to live in North Pittsburgh. Detailed guides for Wexford, Cranberry Township, and Sewickley featuring school ratings, commute times, and market data." />
+        <link rel="canonical" href="https://www.tejasdesai.realtor/neighborhoods" />
+        <meta property="og:url" content="https://www.tejasdesai.realtor/neighborhoods" />
+        <meta property="og:title" content="Pittsburgh Neighborhood Guides | Wexford, Cranberry, Sewickley | Tejas Desai" />
+        <meta property="og:description" content="Discover the best places to live in North Pittsburgh. Detailed guides for Wexford, Cranberry Township, and Sewickley featuring school ratings, commute times, and market data." />
+        <meta property="og:image" content="https://www.tejasdesai.realtor/tejas-headshot.jpg" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="Pittsburgh Neighborhood Guides | Wexford, Cranberry, Sewickley | Tejas Desai" />
+        <meta name="twitter:description" content="Discover the best places to live in North Pittsburgh. Detailed guides for Wexford, Cranberry Township, and Sewickley featuring school ratings, commute times, and market data." />
       </Helmet>
       <Header />
       <main>

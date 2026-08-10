@@ -40,6 +40,14 @@ export default function TestimonialsPage() {
       <Helmet>
         <title>Client Testimonials & Reviews | Tejas Desai Pittsburgh REALTOR®</title>
         <meta name="description" content="Read real client success stories from families who've bought and sold homes in Wexford, Cranberry, and Sewickley with Tejas Desai. Your trusted real estate advisor." />
+        <link rel="canonical" href="https://www.tejasdesai.realtor/testimonials" />
+        <meta property="og:url" content="https://www.tejasdesai.realtor/testimonials" />
+        <meta property="og:title" content="Client Testimonials & Reviews | Tejas Desai Pittsburgh REALTOR®" />
+        <meta property="og:description" content="Read real client success stories from families who've bought and sold homes in Wexford, Cranberry, and Sewickley with Tejas Desai. Your trusted real estate advisor." />
+        <meta property="og:image" content="https://www.tejasdesai.realtor/tejas-headshot.jpg" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="Client Testimonials & Reviews | Tejas Desai Pittsburgh REALTOR®" />
+        <meta name="twitter:description" content="Read real client success stories from families who've bought and sold homes in Wexford, Cranberry, and Sewickley with Tejas Desai. Your trusted real estate advisor." />
       </Helmet>
       <Header />
       <main>

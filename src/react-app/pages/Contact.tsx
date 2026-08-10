@@ -44,6 +44,14 @@ export default function ContactPage() {
       <Helmet>
         <title>Contact Tejas Desai | Pittsburgh North Real Estate Expert</title>
         <meta name="description" content="Reach out to Tejas Desai for expert real estate guidance in Wexford, Cranberry, and Sewickley. Call 412-608-3981 or message me directly to discuss your goals." />
+        <link rel="canonical" href="https://www.tejasdesai.realtor/contact" />
+        <meta property="og:url" content="https://www.tejasdesai.realtor/contact" />
+        <meta property="og:title" content="Contact Tejas Desai | Pittsburgh North Real Estate Expert" />
+        <meta property="og:description" content="Reach out to Tejas Desai for expert real estate guidance in Wexford, Cranberry, and Sewickley. Call 412-608-3981 or message me directly to discuss your goals." />
+        <meta property="og:image" content="https://www.tejasdesai.realtor/tejas-headshot.jpg" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="Contact Tejas Desai | Pittsburgh North Real Estate Expert" />
+        <meta name="twitter:description" content="Reach out to Tejas Desai for expert real estate guidance in Wexford, Cranberry, and Sewickley. Call 412-608-3981 or message me directly to discuss your goals." />
       </Helmet>
       <Header />
       <main>

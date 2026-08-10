@@ -37,6 +37,14 @@ export default function BlogPostPage() {
       <Helmet>
         <title>{post.title} | Tejas Desai Pittsburgh REALTOR®</title>
         <meta name="description" content={post.excerpt} />
+        <link rel="canonical" href={`https://www.tejasdesai.realtor/blog/${slug}`} />
+        <meta property="og:url" content={`https://www.tejasdesai.realtor/blog/${slug}`} />
+        <meta property="og:title" content={`${post.title} | Tejas Desai Pittsburgh REALTOR®`} />
+        <meta property="og:description" content={post.excerpt} />
+        <meta property="og:image" content="https://www.tejasdesai.realtor/tejas-headshot.jpg" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content={`${post.title} | Tejas Desai Pittsburgh REALTOR®`} />
+        <meta name="twitter:description" content={post.excerpt} />
       </Helmet>
       <Header />
       <main>

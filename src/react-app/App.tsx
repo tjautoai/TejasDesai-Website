@@ -13,6 +13,8 @@ import BlogPostPage from "@/react-app/pages/BlogPost";
 import ContactPage from "@/react-app/pages/Contact";
 import TestimonialsPage from "@/react-app/pages/Testimonials";
 import NeighborhoodDetailPage from "@/react-app/pages/NeighborhoodDetail";
+import ComingSoonPage from "@/react-app/pages/ComingSoon";
+import NotFoundPage from "@/react-app/pages/NotFound";
 import Chatbot from "@/react-app/components/Chatbot";
 
 export default function App() {
@@ -33,6 +35,9 @@ export default function App() {
           <Route path="/blog/:slug" element={<BlogPostPage />} />
           <Route path="/contact" element={<ContactPage />} />
           <Route path="/testimonials" element={<TestimonialsPage />} />
+          <Route path="/relocation" element={<ComingSoonPage />} />
+          <Route path="/home-valuation" element={<ComingSoonPage />} />
+          <Route path="*" element={<NotFoundPage />} />
         </Routes>
         <Chatbot />
       </Router>
