@@ -183,6 +183,14 @@ export default function AboutPage() {
       <Helmet>
         <title>About Tejas Desai | Compass REALTOR® | Wexford PA</title>
         <meta name="description" content="Meet Tejas Desai, a Compass REALTOR® in Wexford PA. Corporate background, personal touch. Helping Pittsburgh North families buy and sell homes with patience and expertise." />
+        <link rel="canonical" href="https://www.tejasdesai.realtor/about" />
+        <meta property="og:url" content="https://www.tejasdesai.realtor/about" />
+        <meta property="og:title" content="About Tejas Desai | Compass REALTOR® | Wexford PA" />
+        <meta property="og:description" content="Meet Tejas Desai, a Compass REALTOR® in Wexford PA. Corporate background, personal touch. Helping Pittsburgh North families buy and sell homes with patience and expertise." />
+        <meta property="og:image" content="https://www.tejasdesai.realtor/tejas-headshot.jpg" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="About Tejas Desai | Compass REALTOR® | Wexford PA" />
+        <meta name="twitter:description" content="Meet Tejas Desai, a Compass REALTOR® in Wexford PA. Corporate background, personal touch. Helping Pittsburgh North families buy and sell homes with patience and expertise." />
       </Helmet>
       <PageHero />
       <BioSection />

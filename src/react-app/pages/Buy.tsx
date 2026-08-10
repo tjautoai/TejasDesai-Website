@@ -197,7 +197,7 @@ function MortgageCalculatorSection() {
 
           <div className="bg-white border border-black/10 overflow-hidden">
             <iframe
-              src="https://bit.ly/calculate-mortgage"
+              src="https://www.tejasdesai.realtor/iframe/calculator"
               width="100%"
               height="600"
               frameBorder="0"
@@ -349,6 +349,14 @@ export default function BuyPage() {
       <Helmet>
         <title>Buying a Home in Pittsburgh | Tejas Desai REALTOR®</title>
         <meta name="description" content="Looking for your dream home in Pittsburgh? Browse current listings, use my mortgage calculator, and get my free first-time homebuyer checklist. Tejas Desai makes home buying simple." />
+        <link rel="canonical" href="https://www.tejasdesai.realtor/buy" />
+        <meta property="og:url" content="https://www.tejasdesai.realtor/buy" />
+        <meta property="og:title" content="Buying a Home in Pittsburgh | Tejas Desai REALTOR®" />
+        <meta property="og:description" content="Looking for your dream home in Pittsburgh? Browse current listings, use my mortgage calculator, and get my free first-time homebuyer checklist. Tejas Desai makes home buying simple." />
+        <meta property="og:image" content="https://www.tejasdesai.realtor/tejas-headshot.jpg" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="Buying a Home in Pittsburgh | Tejas Desai REALTOR®" />
+        <meta name="twitter:description" content="Looking for your dream home in Pittsburgh? Browse current listings, use my mortgage calculator, and get my free first-time homebuyer checklist. Tejas Desai makes home buying simple." />
       </Helmet>
       <PageHero />
       <WhyWorkWithMeSection />

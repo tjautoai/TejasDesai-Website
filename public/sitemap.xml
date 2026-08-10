@@ -50,4 +50,76 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  <!-- Blog Articles -->
+  <url>
+    <loc>https://www.tejasdesai.realtor/blog/should-i-buy-now-or-wait-for-rates-to-drop</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.tejasdesai.realtor/blog/why-compass-number-one-brokerage</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.tejasdesai.realtor/blog/pittsburgh-real-estate-market-report-spring-2026</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.tejasdesai.realtor/blog/first-time-homebuyer-guide-pittsburgh</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.tejasdesai.realtor/blog/wexford-vs-cranberry-township-comparison</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.tejasdesai.realtor/blog/relocating-to-pittsburgh-guide</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.tejasdesai.realtor/blog/what-does-a-buyers-agent-actually-do</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.tejasdesai.realtor/blog/top-5-mistakes-pittsburgh-home-buyers-make</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.tejasdesai.realtor/blog/summer-2026-pittsburgh-real-estate-market-update</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <!-- Neighborhood Detail Pages -->
+  <url>
+    <loc>https://www.tejasdesai.realtor/neighborhoods/wexford</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.tejasdesai.realtor/neighborhoods/cranberry-township</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.tejasdesai.realtor/neighborhoods/sewickley</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.tejasdesai.realtor/neighborhoods/north-hills</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.tejasdesai.realtor/neighborhoods/pittsburgh</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>

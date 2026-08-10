@@ -137,6 +137,14 @@ export default function ResourcesPage() {
       <Helmet>
         <title>Pittsburgh Real Estate Calculators & Home Guides | Tejas Desai</title>
         <meta name="description" content="Use my free interactive tools including a Home Affordability Calculator and Rent vs. Buy Calculator. Download expert Pittsburgh real estate guides for buyers and sellers." />
+        <link rel="canonical" href="https://www.tejasdesai.realtor/resources" />
+        <meta property="og:url" content="https://www.tejasdesai.realtor/resources" />
+        <meta property="og:title" content="Pittsburgh Real Estate Calculators & Home Guides | Tejas Desai" />
+        <meta property="og:description" content="Use my free interactive tools including a Home Affordability Calculator and Rent vs. Buy Calculator. Download expert Pittsburgh real estate guides for buyers and sellers." />
+        <meta property="og:image" content="https://www.tejasdesai.realtor/tejas-headshot.jpg" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="Pittsburgh Real Estate Calculators & Home Guides | Tejas Desai" />
+        <meta name="twitter:description" content="Use my free interactive tools including a Home Affordability Calculator and Rent vs. Buy Calculator. Download expert Pittsburgh real estate guides for buyers and sellers." />
       </Helmet>
       <Header />
       <main>

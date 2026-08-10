@@ -467,6 +467,14 @@ export default function SellPage() {
       <Helmet>
         <title>Selling Your Pittsburgh Home | Tejas Desai REALTOR®</title>
         <meta name="description" content="Ready to sell your Pittsburgh home? Get a free home valuation, professional marketing plan, and strategic pricing advice from Tejas Desai. Sell faster and for more with Compass." />
+        <link rel="canonical" href="https://www.tejasdesai.realtor/sell" />
+        <meta property="og:url" content="https://www.tejasdesai.realtor/sell" />
+        <meta property="og:title" content="Selling Your Pittsburgh Home | Tejas Desai REALTOR®" />
+        <meta property="og:description" content="Ready to sell your Pittsburgh home? Get a free home valuation, professional marketing plan, and strategic pricing advice from Tejas Desai. Sell faster and for more with Compass." />
+        <meta property="og:image" content="https://www.tejasdesai.realtor/tejas-headshot.jpg" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="Selling Your Pittsburgh Home | Tejas Desai REALTOR®" />
+        <meta name="twitter:description" content="Ready to sell your Pittsburgh home? Get a free home valuation, professional marketing plan, and strategic pricing advice from Tejas Desai. Sell faster and for more with Compass." />
       </Helmet>
       <PageHero />
       <WhyCompassSection />

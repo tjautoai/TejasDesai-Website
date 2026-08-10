@@ -413,6 +413,14 @@ export default function HomePage() {
       <Helmet>
         <title>Tejas Desai | Pittsburgh REALTOR® | Wexford, Cranberry, Sewickley</title>
         <meta name="description" content="Tejas Desai is a Compass REALTOR® serving Wexford, Cranberry Township, Sewickley, and North Hills PA. Expert guidance for buyers, sellers, and relocators in the Pittsburgh North suburbs. Call 412-608-3981." />
+        <link rel="canonical" href="https://www.tejasdesai.realtor/" />
+        <meta property="og:url" content="https://www.tejasdesai.realtor/" />
+        <meta property="og:title" content="Tejas Desai | Pittsburgh REALTOR® | Wexford, Cranberry, Sewickley" />
+        <meta property="og:description" content="Tejas Desai is a Compass REALTOR® serving Wexford, Cranberry Township, Sewickley, and North Hills PA. Expert guidance for buyers, sellers, and relocators in the Pittsburgh North suburbs. Call 412-608-3981." />
+        <meta property="og:image" content="https://www.tejasdesai.realtor/tejas-headshot.jpg" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="Tejas Desai | Pittsburgh REALTOR® | Wexford, Cranberry, Sewickley" />
+        <meta name="twitter:description" content="Tejas Desai is a Compass REALTOR® serving Wexford, Cranberry Township, Sewickley, and North Hills PA. Expert guidance for buyers, sellers, and relocators in the Pittsburgh North suburbs. Call 412-608-3981." />
       </Helmet>
       <HeroSection />
       <ValuePropsSection />
