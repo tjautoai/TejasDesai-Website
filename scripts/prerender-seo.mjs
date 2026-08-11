@@ -48,26 +48,18 @@ function parseBlogPosts() {
 
 function parseNeighborhoods() {
   const source = read(path.join(srcDir, 'data', 'neighborhoods.ts'));
-  const regex = /id:\s*'([^']+)'[\s\S]*?name:\s*'([^']+)'[\s\S]*?tagline:\s*'([^']+)'[\s\S]*?description:\s*'([^']+)'[\s\S]*?image:\s*([^\n]+?),(?:\r?\n)/g;
-  const items = [];
-  let match;
-  while ((match = regex.exec(source)) !== null) {
-    items.push({
-      id: match[1],
-      name: match[2],
-      tagline: match[3],
-      description: match[4].replace(/\\n\\n/g, ' ').replace(/\\'/g, "'"),
-      image: evalLiteral(match[5].trim().replace(/,$/, '')),
-    });
+  const match = source.match(/export const neighborhoods: Neighborhood\[] = (\[[\s\S]*?\]);/);
+  if (!match) {
+    return [];
   }
-  return items;
+  return evalLiteral(match[1]);
 }
 
 const staticRoutes = [
   {
     route: '/',
-    title: 'Tejas Desai | Pittsburgh REALTOR® | Wexford, Cranberry, Sewickley',
-    description: 'Tejas Desai is a Compass REALTOR® serving Wexford, Cranberry Township, Sewickley, and North Hills PA. Expert guidance for buyers, sellers, and relocators in the Pittsburgh North suburbs. Call 412-608-3981.',
+    title: 'Tejas Desai | Pittsburgh REALTOR® | Wexford, Cranberry, North Hills',
+    description: 'Tejas Desai is a Compass REALTOR® serving Wexford, Cranberry Township, Gibsonia, Marshall Township, Warrendale, and North Hills PA. Expert guidance for buyers, sellers, and relocators in the Pittsburgh north suburbs. Call 412-608-3981.',
     type: 'WebSite',
     schema: [
       {
@@ -156,8 +148,8 @@ const staticRoutes = [
   },
   {
     route: '/neighborhoods',
-    title: 'Pittsburgh Neighborhood Guides | Wexford, Cranberry, Sewickley | Tejas Desai',
-    description: 'Discover the best places to live in North Pittsburgh. Detailed guides for Wexford, Cranberry Township, and Sewickley featuring school ratings, commute times, and market data.',
+    title: 'Pittsburgh Northern Suburbs Neighborhood Guides | Tejas Desai REALTOR®',
+    description: 'Explore neighborhood guides for Wexford, Cranberry Township, Warrendale, Gibsonia, Marshall Township, North Hills, and other north-of-Pittsburgh communities with Tejas Desai.',
     type: 'CollectionPage'
   },
   {
@@ -261,12 +253,13 @@ function articleSchema(post) {
 function neighborhoodSchema(neighborhood) {
   return {
     '@context': 'https://schema.org',
-    '@type': 'Place',
+    '@type': neighborhood.placeType || 'Place',
     name: neighborhood.name,
-    description: neighborhood.description,
+    description: neighborhood.metaDescription || neighborhood.description,
     url: `${site}/neighborhoods/${neighborhood.id}`,
     image: neighborhood.image.startsWith('http') ? neighborhood.image : `${site}${neighborhood.image}`,
-    containedInPlace: { '@type': 'AdministrativeArea', name: 'Pittsburgh, Pennsylvania' }
+    containedInPlace: { '@type': 'AdministrativeArea', name: neighborhood.county || 'Allegheny County' },
+    subjectOf: `${site}/neighborhoods/${neighborhood.id}`
   };
 }
 
@@ -330,14 +323,29 @@ function buildAll() {
   }
 
   for (const neighborhood of neighborhoods) {
+    const faqSchema = neighborhood.faqs?.length
+      ? {
+          '@context': 'https://schema.org',
+          '@type': 'FAQPage',
+          mainEntity: neighborhood.faqs.map((faq) => ({
+            '@type': 'Question',
+            name: faq.question,
+            acceptedAnswer: { '@type': 'Answer', text: faq.answer },
+          })),
+        }
+      : null;
+
     routes.push({
       route: `/neighborhoods/${neighborhood.id}`,
-      title: `${neighborhood.name} | Pittsburgh Neighborhood Guide | Tejas Desai`,
-      description: `Learn about ${neighborhood.name} in Pittsburgh. Schools, commute, and real estate market insights with Tejas Desai, REALTOR® .`,
+      title: `${neighborhood.name} Real Estate Guide | Tejas Desai REALTOR®`,
+      description: neighborhood.metaDescription,
       type: 'ProfilePage',
       image: neighborhood.image.startsWith('http') ? neighborhood.image : `${site}${neighborhood.image}`,
       breadcrumbLabel: neighborhood.name,
-      schema: [neighborhoodSchema(neighborhood)]
+      schema: [
+        neighborhoodSchema(neighborhood),
+        ...(faqSchema ? [faqSchema] : []),
+      ]
     });
   }
 

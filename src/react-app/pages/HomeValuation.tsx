@@ -235,6 +235,9 @@ function ValuationFormSection() {
                   <option value="">Select your city</option>
                   <option value="Wexford">Wexford</option>
                   <option value="Cranberry Township">Cranberry Township</option>
+                  <option value="Warrendale">Warrendale</option>
+                  <option value="Gibsonia">Gibsonia</option>
+                  <option value="Marshall Township">Marshall Township</option>
                   <option value="Sewickley">Sewickley</option>
                   <option value="North Hills">North Hills</option>
                   <option value="McCandless">McCandless</option>

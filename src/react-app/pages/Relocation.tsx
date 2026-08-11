@@ -17,7 +17,7 @@ const reasons = [
     icon: GraduationCap,
     title: 'Top-Ranked Schools',
     description:
-      'North Allegheny, Pine-Richland, Seneca Valley, and Quaker Valley — consistently ranked among the best in Pennsylvania.',
+      'Many north suburban buyers compare districts such as North Allegheny, Pine-Richland, Seneca Valley, and Quaker Valley while narrowing the map. Exact school assignment should always be confirmed by address.',
   },
   {
     icon: Clock,
@@ -95,7 +95,7 @@ function HeroSection() {
           <p className="text-xl md:text-2xl text-white/80 mb-10 font-light animate-fade-in max-w-2xl leading-relaxed">
             Relocating to a new city is one of life's biggest decisions.
             I'll help you navigate Pittsburgh's northern suburbs — from Wexford
-            and Cranberry Township to Sewickley — so you find the right home
+            and Cranberry Township to North Hills and Gibsonia — so you find the right home
             in the right community, without the stress.
           </p>
           <div
@@ -199,9 +199,9 @@ function NeighborhoodPreviewsSection() {
                   <Home size={16} className="text-champagne flex-shrink-0" />
                   <div>
                     <p className="text-xs uppercase tracking-widest text-muted-foreground">
-                      Median Price
+                      Housing Snapshot
                     </p>
-                    <p className="font-medium">{neighborhood.medianPrice}</p>
+                    <p className="font-medium text-sm">{neighborhood.housingSnapshot}</p>
                   </div>
                 </div>
                 <div className="flex items-center gap-3">
@@ -307,7 +307,7 @@ function TrustSection() {
             </p>
             <p className="text-lg text-muted-foreground leading-relaxed mb-8">
               That experience changed everything about how I practice real estate.
-              I don't just sell homes — I help families relocate with confidence.
+              I don't just sell homes — I help relocating households compare neighborhoods with confidence.
               I know what it feels like to be overwhelmed by choices, and I know
               what it takes to find the right fit. Every relocation client gets
               the same care, patience, and market knowledge I wish I'd had when
@@ -369,7 +369,7 @@ export default function RelocationPage() {
         <title>Relocating to Pittsburgh Northern Suburbs | Tejas Desai REALTOR</title>
         <meta
           name="description"
-          content="Planning a move to Pittsburgh's northern suburbs? Tejas Desai helps relocating families find the perfect neighborhood in Wexford, Cranberry Township, and beyond. Get your relocation guide."
+          content="Planning a move to Pittsburgh's northern suburbs? Tejas Desai helps relocating buyers compare Wexford, Cranberry Township, North Hills, and nearby communities with a practical relocation guide."
         />
         <link rel="canonical" href="https://www.tejasdesai.realtor/relocation" />
         <meta property="og:url" content="https://www.tejasdesai.realtor/relocation" />
@@ -379,7 +379,7 @@ export default function RelocationPage() {
         />
         <meta
           property="og:description"
-          content="Planning a move to Pittsburgh's northern suburbs? Tejas Desai helps relocating families find the perfect neighborhood in Wexford, Cranberry Township, and beyond. Get your relocation guide."
+          content="Planning a move to Pittsburgh's northern suburbs? Tejas Desai helps relocating buyers compare Wexford, Cranberry Township, North Hills, and nearby communities with a practical relocation guide."
         />
         <meta
           property="og:image"
@@ -392,7 +392,7 @@ export default function RelocationPage() {
         />
         <meta
           name="twitter:description"
-          content="Planning a move to Pittsburgh's northern suburbs? Tejas Desai helps relocating families find the perfect neighborhood in Wexford, Cranberry Township, and beyond. Get your relocation guide."
+          content="Planning a move to Pittsburgh's northern suburbs? Tejas Desai helps relocating buyers compare Wexford, Cranberry Township, North Hills, and nearby communities with a practical relocation guide."
         />
       </Helmet>
 

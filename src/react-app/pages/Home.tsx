@@ -4,6 +4,7 @@ import { Helmet } from 'react-helmet-async';
 import { ArrowRight, Home, Building2, Users, Star, TrendingUp, Clock, MapPin } from 'lucide-react';
 import Layout from '@/react-app/components/Layout';
 import { allListings } from '@/react-app/data/listings';
+import { neighborhoods } from '@/react-app/data/neighborhoods';
 
 // Hero section with full-bleed image
 function HeroSection() {
@@ -55,7 +56,7 @@ function ValuePropsSection() {
     {
       icon: MapPin,
       title: 'Local Expertise',
-      description: 'Deep knowledge of Pittsburgh, Wexford, Cranberry Township, and the North Hills market.',
+      description: "Deep knowledge of Pittsburgh's northern suburbs including Wexford, Cranberry Township, Gibsonia, Marshall Township, and North Hills search paths.",
     },
     {
       icon: Building2,
@@ -346,33 +347,7 @@ function LeadCaptureSection() {
 
 // Neighborhoods Preview
 function NeighborhoodsPreviewSection() {
-  const neighborhoodsCards = [
-    { 
-      name: 'Wexford', 
-      id: 'wexford',
-      image: '/Wexford.jpg' 
-    },
-    { 
-      name: 'Cranberry Township', 
-      id: 'cranberry-township',
-      image: '/Cranberry.jpg' 
-    },
-    { 
-      name: 'Sewickley', 
-      id: 'sewickley',
-      image: '/Sewickley.jpg' 
-    },
-    { 
-      name: 'North Hills', 
-      id: 'north-hills',
-      image: '/NorthHills.jpg' 
-    },
-    { 
-      name: 'Pittsburgh', 
-      id: 'pittsburgh',
-      image: 'https://images.unsplash.com/photo-1474487548417-781cb71495f3?w=800' 
-    },
-  ];
+  const neighborhoodsCards = neighborhoods.filter((item) => item.priority);
 
   return (
     <section className="py-24">
@@ -387,12 +362,12 @@ function NeighborhoodsPreviewSection() {
           </Link>
         </div>
 
-        <div className="grid grid-cols-2 lg:grid-cols-5 gap-4">
-          {neighborhoodsCards.map((neighborhood, index) => (
-            <Link to={`/neighborhoods#${neighborhood.id}`} key={index} className="group relative aspect-[3/4] overflow-hidden">
+        <div className="grid grid-cols-2 lg:grid-cols-3 gap-4">
+          {neighborhoodsCards.map((neighborhood) => (
+            <Link to={`/neighborhoods/${neighborhood.id}`} key={neighborhood.id} className="group relative aspect-[3/4] overflow-hidden">
               <img
                 src={neighborhood.image}
-                alt={neighborhood.name}
+                alt={neighborhood.imageAlt}
                 className="w-full h-full object-cover img-editorial grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-500"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
@@ -411,16 +386,16 @@ export default function HomePage() {
   return (
     <Layout>
       <Helmet>
-        <title>Tejas Desai | Pittsburgh REALTOR® | Wexford, Cranberry, Sewickley</title>
-        <meta name="description" content="Tejas Desai is a Compass REALTOR® serving Wexford, Cranberry Township, Sewickley, and North Hills PA. Expert guidance for buyers, sellers, and relocators in the Pittsburgh North suburbs. Call 412-608-3981." />
+        <title>Tejas Desai | Pittsburgh REALTOR® | Wexford, Cranberry, North Hills</title>
+        <meta name="description" content="Tejas Desai is a Compass REALTOR® serving Wexford, Cranberry Township, Gibsonia, Marshall Township, Warrendale, and North Hills PA. Expert guidance for buyers, sellers, and relocators in the Pittsburgh north suburbs. Call 412-608-3981." />
         <link rel="canonical" href="https://www.tejasdesai.realtor/" />
         <meta property="og:url" content="https://www.tejasdesai.realtor/" />
-        <meta property="og:title" content="Tejas Desai | Pittsburgh REALTOR® | Wexford, Cranberry, Sewickley" />
-        <meta property="og:description" content="Tejas Desai is a Compass REALTOR® serving Wexford, Cranberry Township, Sewickley, and North Hills PA. Expert guidance for buyers, sellers, and relocators in the Pittsburgh North suburbs. Call 412-608-3981." />
+        <meta property="og:title" content="Tejas Desai | Pittsburgh REALTOR® | Wexford, Cranberry, North Hills" />
+        <meta property="og:description" content="Tejas Desai is a Compass REALTOR® serving Wexford, Cranberry Township, Gibsonia, Marshall Township, Warrendale, and North Hills PA. Expert guidance for buyers, sellers, and relocators in the Pittsburgh north suburbs. Call 412-608-3981." />
         <meta property="og:image" content="https://www.tejasdesai.realtor/tejas-headshot.jpg" />
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Tejas Desai | Pittsburgh REALTOR® | Wexford, Cranberry, Sewickley" />
-        <meta name="twitter:description" content="Tejas Desai is a Compass REALTOR® serving Wexford, Cranberry Township, Sewickley, and North Hills PA. Expert guidance for buyers, sellers, and relocators in the Pittsburgh North suburbs. Call 412-608-3981." />
+        <meta name="twitter:title" content="Tejas Desai | Pittsburgh REALTOR® | Wexford, Cranberry, North Hills" />
+        <meta name="twitter:description" content="Tejas Desai is a Compass REALTOR® serving Wexford, Cranberry Township, Gibsonia, Marshall Township, Warrendale, and North Hills PA. Expert guidance for buyers, sellers, and relocators in the Pittsburgh north suburbs. Call 412-608-3981." />
       </Helmet>
       <HeroSection />
       <ValuePropsSection />
