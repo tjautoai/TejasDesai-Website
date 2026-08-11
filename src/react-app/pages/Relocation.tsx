@@ -300,7 +300,7 @@ function TrustSection() {
               A Relocation Story You Can Trust
             </h2>
             <p className="text-lg text-muted-foreground leading-relaxed mb-6">
-              I moved my own family to Pittsburgh in 2018. We didn't know a soul
+              I moved my own family to Pittsburgh in 2022. We didn't know a soul
               in the city. We had to figure out school districts, commute times,
               and which neighborhoods fit our lifestyle — all while navigating a
               competitive market in a city we barely knew.

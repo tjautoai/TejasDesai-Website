@@ -1,5 +1,5 @@
+import { useEffect } from 'react';
 import { useParams, Link } from 'react-router';
-import { Helmet } from 'react-helmet-async';
 import Header from '@/react-app/components/Header';
 import Footer from '@/react-app/components/Footer';
 import { neighborhoods } from '@/react-app/data/neighborhoods';
@@ -27,20 +27,33 @@ export default function NeighborhoodDetailPage() {
     );
   }
 
+  useEffect(() => {
+    const title = `${neighborhood.name} | Pittsburgh Neighborhood Guide | Tejas Desai`;
+    const description = `Learn about ${neighborhood.name} in Pittsburgh. Schools, commute, and real estate market insights with Tejas Desai, REALTOR®.`;
+    const canonical = `https://www.tejasdesai.realtor/neighborhoods/${id}`;
+
+    document.title = title;
+
+    const setMeta = (selector: string, attribute: 'content' | 'href', value: string) => {
+      const element = document.querySelector(selector) as HTMLMetaElement | HTMLLinkElement | null;
+      if (element) {
+        element.setAttribute(attribute, value);
+      }
+    };
+
+    setMeta('meta[name="description"]', 'content', description);
+    setMeta('link[rel="canonical"]', 'href', canonical);
+    setMeta('meta[property="og:url"]', 'content', canonical);
+    setMeta('meta[property="og:title"]', 'content', title);
+    setMeta('meta[property="og:description"]', 'content', description);
+    setMeta('meta[property="og:image"]', 'content', 'https://www.tejasdesai.realtor/tejas-headshot.jpg');
+    setMeta('meta[name="twitter:card"]', 'content', 'summary_large_image');
+    setMeta('meta[name="twitter:title"]', 'content', title);
+    setMeta('meta[name="twitter:description"]', 'content', description);
+  }, [id, neighborhood.name]);
+
   return (
     <>
-      <Helmet>
-        <title>{neighborhood.name} | Pittsburgh Neighborhood Guide | Tejas Desai</title>
-        <meta name="description" content={`Learn about ${neighborhood.name} in Pittsburgh. Schools, commute, and real estate market insights with Tejas Desai, REALTOR®.`} />
-        <link rel="canonical" href={`https://www.tejasdesai.realtor/neighborhoods/${id}`} />
-        <meta property="og:url" content={`https://www.tejasdesai.realtor/neighborhoods/${id}`} />
-        <meta property="og:title" content={`${neighborhood.name} | Pittsburgh Neighborhood Guide | Tejas Desai`} />
-        <meta property="og:description" content={`Learn about ${neighborhood.name} in Pittsburgh. Schools, commute, and real estate market insights with Tejas Desai, REALTOR®.`} />
-        <meta property="og:image" content="https://www.tejasdesai.realtor/tejas-headshot.jpg" />
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content={`${neighborhood.name} | Pittsburgh Neighborhood Guide | Tejas Desai`} />
-        <meta name="twitter:description" content={`Learn about ${neighborhood.name} in Pittsburgh. Schools, commute, and real estate market insights with Tejas Desai, REALTOR®.`} />
-      </Helmet>
       <Header />
       <main>
         {/* Hero Section */}

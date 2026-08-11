@@ -1,5 +1,5 @@
+import { useEffect } from 'react';
 import { useParams, Link } from 'react-router';
-import { Helmet } from 'react-helmet-async';
 import Header from '@/react-app/components/Header';
 import Footer from '@/react-app/components/Footer';
 import { blogPosts } from '@/react-app/data/blogPosts';
@@ -32,20 +32,33 @@ export default function BlogPostPage() {
   const prevPost = currentIndex > 0 ? blogPosts[currentIndex - 1] : null;
   const nextPost = currentIndex < blogPosts.length - 1 ? blogPosts[currentIndex + 1] : null;
 
+  useEffect(() => {
+    const title = `${post.title} | Tejas Desai Pittsburgh REALTOR®`;
+    const description = post.excerpt;
+    const canonical = `https://www.tejasdesai.realtor/blog/${slug}`;
+
+    document.title = title;
+
+    const setMeta = (selector: string, attribute: 'content' | 'href', value: string) => {
+      const element = document.querySelector(selector) as HTMLMetaElement | HTMLLinkElement | null;
+      if (element) {
+        element.setAttribute(attribute, value);
+      }
+    };
+
+    setMeta('meta[name="description"]', 'content', description);
+    setMeta('link[rel="canonical"]', 'href', canonical);
+    setMeta('meta[property="og:url"]', 'content', canonical);
+    setMeta('meta[property="og:title"]', 'content', title);
+    setMeta('meta[property="og:description"]', 'content', description);
+    setMeta('meta[property="og:image"]', 'content', 'https://www.tejasdesai.realtor/tejas-headshot.jpg');
+    setMeta('meta[name="twitter:card"]', 'content', 'summary_large_image');
+    setMeta('meta[name="twitter:title"]', 'content', title);
+    setMeta('meta[name="twitter:description"]', 'content', description);
+  }, [post.excerpt, post.title, slug]);
+
   return (
     <>
-      <Helmet>
-        <title>{post.title} | Tejas Desai Pittsburgh REALTOR®</title>
-        <meta name="description" content={post.excerpt} />
-        <link rel="canonical" href={`https://www.tejasdesai.realtor/blog/${slug}`} />
-        <meta property="og:url" content={`https://www.tejasdesai.realtor/blog/${slug}`} />
-        <meta property="og:title" content={`${post.title} | Tejas Desai Pittsburgh REALTOR®`} />
-        <meta property="og:description" content={post.excerpt} />
-        <meta property="og:image" content="https://www.tejasdesai.realtor/tejas-headshot.jpg" />
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content={`${post.title} | Tejas Desai Pittsburgh REALTOR®`} />
-        <meta name="twitter:description" content={post.excerpt} />
-      </Helmet>
       <Header />
       <main>
         <article>
