@@ -26,7 +26,7 @@ function PageHero() {
             From first-time buyers to move-up buyers, I'll guide you through every step 
             of finding and securing the right home for your goals.
           </p>
-          <Link to="/listings" className="btn-primary inline-block">
+          <Link to="/listings" className="btn-primary inline-block" id="buyer-cta" data-analytics-event="realtor_buyer_cta">
             Browse Available Homes
           </Link>
         </div>

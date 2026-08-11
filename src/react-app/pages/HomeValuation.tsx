@@ -209,7 +209,7 @@ function ValuationFormSection() {
           </div>
 
           <div className="bg-white border border-black/10 p-8 lg:p-10">
-            <form onSubmit={handleSubmit} className="space-y-6">
+            <form onSubmit={handleSubmit} className="space-y-6" id="home-valuation-form" data-analytics-form="realtor_home_valuation_form" data-analytics-event="realtor_home_valuation_submit">
               <div>
                 <label className="block text-sm font-medium mb-2">Property Address *</label>
                 <input
@@ -346,7 +346,7 @@ function ValuationFormSection() {
               <button
                 type="submit"
                 disabled={isSubmitting}
-                className="btn-primary w-full disabled:opacity-50"
+                className="btn-primary w-full disabled:opacity-50" data-analytics-event="realtor_home_valuation_submit"
               >
                 {isSubmitting ? 'Sending...' : 'Request My Free Valuation'}
               </button>

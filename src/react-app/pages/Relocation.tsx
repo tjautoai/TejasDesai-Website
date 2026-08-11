@@ -102,7 +102,7 @@ function HeroSection() {
             className="flex flex-col sm:flex-row gap-4 animate-fade-in"
             style={{ animationDelay: '0.4s' }}
           >
-            <Link to="/contact" className="btn-primary text-center">
+            <Link to="/contact" className="btn-primary text-center" id="relocation-cta" data-analytics-event="realtor_relocation_cta">
               Start Your Relocation
             </Link>
             <Link
