@@ -55,9 +55,9 @@ function BioSection() {
             
             <div className="space-y-6 text-lg leading-relaxed text-muted-foreground">
               <p>
-                I bring 20+ years of corporate experience, navigating high-stakes negotiations, 
+                I bring 25+ years of professional experience, navigating high-stakes negotiations, 
                 building relationships, and advocating for my clients and teams. When my family 
-                made the move to Pittsburgh in 2022, I found more than just a new city — I found home.
+                made the move to Pittsburgh in 2022, I found more than just a new city. I found home.
               </p>
               
               <p>
@@ -93,7 +93,7 @@ function BioSection() {
               <div className="border-t border-black/10 pt-6">
                 <Briefcase size={24} strokeWidth={1.5} className="mb-4" />
                 <h3 className="font-medium text-lg mb-2 text-foreground">Corporate Experience</h3>
-                <p className="text-lg text-muted-foreground leading-relaxed">20+ years of corporate experience in negotiation and client advocacy</p>
+                <p className="text-lg text-muted-foreground leading-relaxed">25+ years of professional experience in negotiation and client advocacy</p>
               </div>
               <div className="border-t border-black/10 pt-6">
                 <Heart size={24} strokeWidth={1.5} className="mb-4" />

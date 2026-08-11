@@ -60,7 +60,7 @@ function ValuePropsSection() {
     {
       icon: Building2,
       title: 'Corporate Background',
-      description: '20+ years of corporate experience in negotiation, strategy, and client advocacy.',
+      description: '25+ years of professional experience in negotiation, strategy, and client advocacy.',
     },
     {
       icon: Users,
@@ -160,7 +160,7 @@ function AboutTeaserSection() {
             <p className="text-sm uppercase tracking-widest text-muted-foreground mb-4">About</p>
             <h2 className="text-display text-4xl md:text-5xl mb-6">Meet Tejas Desai</h2>
             <p className="text-lg text-muted-foreground leading-relaxed mb-6">
-              With 20+ years of corporate experience, I relocated my family to Pittsburgh 
+              With 25+ years of professional experience, I relocated my family to Pittsburgh 
               and fell in love with the neighborhoods, the people, and the pace of life here.
             </p>
             <p className="text-lg text-muted-foreground leading-relaxed mb-8">
