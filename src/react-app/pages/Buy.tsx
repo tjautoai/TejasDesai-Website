@@ -23,8 +23,8 @@ function PageHero() {
             Find Your Perfect Pittsburgh Home
           </h1>
           <p className="text-xl text-white/80 mb-8">
-            From first-time buyers to growing families, I'll guide you through every step 
-            of finding and securing your dream home.
+            From first-time buyers to move-up buyers, I'll guide you through every step 
+            of finding and securing the right home for your goals.
           </p>
           <Link to="/listings" className="btn-primary inline-block">
             Browse Available Homes
@@ -293,12 +293,12 @@ function NeighborhoodsCTASection() {
             {[
               { name: 'Wexford', id: 'wexford', image: '/Wexford.jpg' },
               { name: 'Cranberry Township', id: 'cranberry-township', image: '/Cranberry.jpg' },
-              { name: 'Sewickley', id: 'sewickley', image: '/Sewickley.jpg' },
+              { name: 'Gibsonia', id: 'gibsonia', image: '/NorthHills.jpg' },
               { name: 'North Hills', id: 'north-hills', image: '/NorthHills.jpg' },
             ].map((area, index) => (
               <Link 
                 key={index} 
-                to={`/neighborhoods#${area.id}`}
+                to={`/neighborhoods/${area.id}`}
                 className="group relative aspect-square overflow-hidden"
               >
                 <img 
