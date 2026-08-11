@@ -183,7 +183,7 @@ function ContactFormSection() {
           {/* Contact Form */}
           <div>
             <h2 className="text-display text-3xl mb-8">Send a Message</h2>
-            <form onSubmit={handleSubmit} className="space-y-6">
+            <form onSubmit={handleSubmit} className="space-y-6" id="contact-form" data-analytics-form="realtor_contact_form" data-analytics-event="realtor_contact_submit">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <div>
                   <label className="block text-sm uppercase tracking-widest mb-2">First Name</label>
@@ -257,7 +257,7 @@ function ContactFormSection() {
               <button
                 type="submit"
                 disabled={isSubmitting}
-                className="w-full bg-black text-white py-4 text-sm uppercase tracking-widest hover:bg-white hover:text-black border border-black transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
+                className="w-full bg-black text-white py-4 text-sm uppercase tracking-widest hover:bg-white hover:text-black border border-black transition-colors disabled:opacity-50 disabled:cursor-not-allowed" data-analytics-event="realtor_contact_submit"
               >
                 {isSubmitting ? 'Sending...' : 'Send Message'}
               </button>
